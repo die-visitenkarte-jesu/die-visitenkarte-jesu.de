@@ -1,0 +1,191 @@
+/* Watercolor / Soft Pastel — Gentle translucent #7cb200 lime-green washes and serene curves */
+:root {
+  --flyer-bright: #ffffff;
+  --flyer-base: #a8c97f;
+  --flyer-rich: #e5f0d4;
+  --flyer-deep: #cce9ab;
+  --flyer-dark: #566b3b;
+  --flyer-ink: #25301a;
+  --flyer-hero-inner: rgba(255, 255, 255, 0.45);
+  --flyer-header-bg: rgba(255, 255, 255, 0.85);
+  --flyer-border-soft: rgba(86, 107, 59, 0.22);
+  --flyer-border-hero: rgba(86, 107, 59, 0.28);
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 18%, #e2f0ca 0%, transparent 48%),
+    radial-gradient(circle at 88% 22%, #eef6e0 0%, transparent 46%),
+    radial-gradient(circle at 50% 90%, #d8eab8 0%, transparent 52%),
+    #f6faf0 !important;
+  color: #25301a !important;
+}
+
+header,
+footer {
+  background: rgba(255, 255, 255, 0.82) !important;
+  backdrop-filter: blur(10px) !important;
+  border-color: rgba(86, 107, 59, 0.2) !important;
+}
+
+header .rounded-sm {
+  background: #cce9ab !important;
+  border: 1px solid rgba(86, 107, 59, 0.3) !important;
+  border-radius: 9999px !important;
+}
+
+header .rounded-sm svg {
+  stroke: #25301a !important;
+}
+
+header .rounded-full,
+header button.rounded-full {
+  background: #f4f9ec !important;
+  border: 1px solid rgba(86, 107, 59, 0.28) !important;
+  color: #25301a !important;
+}
+
+header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 1px solid rgba(86, 107, 59, 0.18) !important;
+  border-radius: 2rem !important;
+  box-shadow: 0 22px 55px -20px rgba(86, 107, 59, 0.22) !important;
+}
+
+article > div:first-child {
+  background: linear-gradient(135deg, #d8eab8 0%, #c1df94 55%, #a8c97f 100%) !important;
+  border-bottom: 1px solid rgba(86, 107, 59, 0.2) !important;
+}
+
+article > div:first-child > div {
+  background: rgba(255, 255, 255, 0.42) !important;
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  border-radius: 1.5rem !important;
+}
+
+article > div:first-child h1,
+article > div:first-child p {
+  color: #25301a !important;
+}
+
+article > div:first-child p.rounded-full,
+article > div:first-child .h-12.w-12 {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1px solid rgba(86, 107, 59, 0.25) !important;
+  color: #25301a !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #566b3b !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: rgba(86, 107, 59, 0.45) !important;
+}
+
+article section,
+article blockquote {
+  background: #f6faf0 !important;
+  border: 1px solid rgba(86, 107, 59, 0.18) !important;
+  border-radius: 1.5rem !important;
+}
+
+article blockquote {
+  background: #eef6e0 !important;
+  border-left: 4px solid #7cb200 !important;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #7cb200 !important;
+  color: #0a120c !important;
+  border: none !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 8px 20px -8px rgba(124, 178, 0, 0.6) !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: #ffffff !important;
+  color: #25301a !important;
+  border: 1px solid rgba(86, 107, 59, 0.3) !important;
+  border-radius: 9999px !important;
+}
+
+article section span.rounded {
+  background: #e2f0ca !important;
+  border-color: rgba(86, 107, 59, 0.3) !important;
+}
+
+/* Dark Mode — Watercolor / Soft Pastel */
+html[data-color-mode="dark"] {
+  --flyer-bright: #1e2616;
+  --flyer-ink: #eaf2e0;
+}
+
+html[data-color-mode="dark"] body {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(168, 201, 127, 0.16) 0%, transparent 48%),
+    radial-gradient(circle at 88% 80%, rgba(124, 178, 0, 0.12) 0%, transparent 48%),
+    #141a0f !important;
+  color: #eaf2e0 !important;
+}
+
+html[data-color-mode="dark"] header,
+html[data-color-mode="dark"] footer {
+  background: rgba(24, 32, 18, 0.88) !important;
+  border-color: rgba(168, 201, 127, 0.24) !important;
+}
+
+html[data-color-mode="dark"] header a,
+html[data-color-mode="dark"] footer p,
+html[data-color-mode="dark"] footer a {
+  color: #eaf2e0 !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #242f1b !important;
+  border-color: rgba(168, 201, 127, 0.3) !important;
+  color: #eaf2e0 !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #1e2616;
+  color: #eaf2e0;
+}
+
+html[data-color-mode="dark"] article {
+  background: rgba(30, 38, 22, 0.92) !important;
+  border-color: rgba(168, 201, 127, 0.24) !important;
+}
+
+html[data-color-mode="dark"] article > div:first-child {
+  background: linear-gradient(135deg, #324022 0%, #27331a 100%) !important;
+}
+
+html[data-color-mode="dark"] article > div:first-child h1,
+html[data-color-mode="dark"] article > div:first-child p,
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p,
+html[data-color-mode="dark"] article blockquote p,
+html[data-color-mode="dark"] article blockquote footer {
+  color: #eaf2e0 !important;
+}
+
+html[data-color-mode="dark"] article section,
+html[data-color-mode="dark"] article blockquote {
+  background: #242f1b !important;
+  border-color: rgba(168, 201, 127, 0.22) !important;
+}
+
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex {
+  background: transparent !important;
+  color: #eaf2e0 !important;
+  border-color: rgba(168, 201, 127, 0.35) !important;
+}

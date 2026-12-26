@@ -1,0 +1,188 @@
+/* High-Contrast (AAA) — Maximum WCAG AAA legibility with crisp #7cb200-derived focus accents */
+:root {
+  --flyer-bright: #ffffff;
+  --flyer-base: #3f590f;
+  --flyer-rich: #f5f5f5;
+  --flyer-deep: #000000;
+  --flyer-dark: #2a3c09;
+  --flyer-ink: #000000;
+  --flyer-hero-inner: transparent;
+  --flyer-header-bg: #ffffff;
+  --flyer-border-soft: #000000;
+  --flyer-border-hero: #000000;
+}
+
+body {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+header,
+footer {
+  background: #ffffff !important;
+  border-color: #000000 !important;
+  border-width: 3px !important;
+}
+
+header .rounded-sm {
+  background: #3f590f !important;
+  border: 2px solid #000000 !important;
+}
+
+header .rounded-sm svg {
+  stroke: #ffffff !important;
+}
+
+header .rounded-full,
+header button.rounded-full {
+  background: #ffffff !important;
+  border: 2px solid #000000 !important;
+  color: #000000 !important;
+}
+
+header a[aria-current="true"] {
+  background: #000000 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: #ffffff !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+article > div:first-child {
+  background: #3f590f !important;
+  border-bottom: 3px solid #000000 !important;
+}
+
+article > div:first-child > div {
+  background: transparent !important;
+  border: 2px solid #ffffff !important;
+}
+
+article > div:first-child h1,
+article > div:first-child p {
+  color: #ffffff !important;
+}
+
+article > div:first-child p.rounded-full,
+article > div:first-child .h-12.w-12 {
+  background: #000000 !important;
+  border: 2px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #ffffff !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: #ffffff !important;
+  height: 3px !important;
+}
+
+article section,
+article blockquote {
+  background: #ffffff !important;
+  border: 3px solid #000000 !important;
+  color: #000000 !important;
+}
+
+article blockquote {
+  border-left: 8px solid #3f590f !important;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #3f590f !important;
+  color: #ffffff !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+  text-decoration: underline !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  text-decoration: underline !important;
+}
+
+article section span.rounded {
+  background: #ffff00 !important;
+  border: 2px solid #000000 !important;
+  color: #000000 !important;
+}
+
+/* Dark Mode — High-Contrast (AAA) */
+html[data-color-mode="dark"] {
+  --flyer-bright: #000000;
+  --flyer-ink: #ffffff;
+}
+
+html[data-color-mode="dark"] body,
+html[data-color-mode="dark"] header,
+html[data-color-mode="dark"] footer,
+html[data-color-mode="dark"] article,
+html[data-color-mode="dark"] article section,
+html[data-color-mode="dark"] article blockquote {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-color-mode="dark"] header a,
+html[data-color-mode="dark"] footer p,
+html[data-color-mode="dark"] footer a,
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p,
+html[data-color-mode="dark"] article blockquote p,
+html[data-color-mode="dark"] article blockquote footer {
+  color: #ffffff !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #000000 !important;
+  border-color: #7cb200 !important;
+  color: #ffffff !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #000000;
+  color: #ffffff;
+}
+
+html[data-color-mode="dark"] header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+html[data-color-mode="dark"] article > div:first-child {
+  background: #000000 !important;
+  border-bottom: 3px solid #7cb200 !important;
+}
+
+html[data-color-mode="dark"] article blockquote {
+  border-left: 8px solid #7cb200 !important;
+}
+
+html[data-color-mode="dark"] article a[target="_blank"].inline-flex {
+  background: #7cb200 !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #7cb200 !important;
+}
+
+html[data-color-mode="dark"] article section span.rounded {
+  background: #000000 !important;
+  border-color: #ffff00 !important;
+  color: #ffff00 !important;
+}

@@ -1,0 +1,212 @@
+/* Sakura — Soft cherry-blossom pink flyer theme with warm plum-charcoal ink */
+:root {
+  --flyer-bright: #fff9fb;
+  --flyer-base: #e75480;
+  --flyer-rich: #d64572;
+  --flyer-deep: #9e2f56;
+  --flyer-dark: #6e1e3c;
+  --flyer-ink: #2b1420;
+  --flyer-hero-inner: rgba(255, 249, 251, 0.22);
+  --flyer-header-bg: rgba(255, 249, 251, 0.94);
+  --flyer-border-soft: rgba(158, 47, 86, 0.26);
+  --flyer-border-hero: rgba(255, 255, 255, 0.55);
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 16%, #ffd6e5 0%, transparent 45%),
+    radial-gradient(circle at 86% 20%, #ffe6ef 0%, transparent 42%),
+    radial-gradient(circle at 75% 88%, #f8bbd0 0%, transparent 48%),
+    linear-gradient(155deg, #ffeef4 0%, #ffdbe8 52%, #f9c6d8 100%) !important;
+  color: #2b1420 !important;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+header,
+footer {
+  background: rgba(255, 249, 251, 0.92) !important;
+  backdrop-filter: blur(12px) !important;
+  border-color: #d64572 !important;
+}
+
+header .rounded-sm {
+  background: #e75480 !important;
+  border-color: #9e2f56 !important;
+  border-radius: 9999px !important;
+}
+
+header .rounded-sm svg {
+  stroke: #ffffff !important;
+}
+
+header .rounded-full,
+header button.rounded-full {
+  background: #fff0f5 !important;
+  border-color: #9e2f56 !important;
+  color: #2b1420 !important;
+}
+
+header a[aria-current="true"] {
+  background: #d64572 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: rgba(255, 250, 252, 0.96) !important;
+  border: 2px solid #9e2f56 !important;
+  border-radius: 1.75rem !important;
+  box-shadow: 0 24px 60px -18px rgba(158, 47, 86, 0.28) !important;
+}
+
+article > div:first-child {
+  background: linear-gradient(135deg, #f78fb3 0%, #e75480 55%, #c44569 100%) !important;
+  border-bottom: 2px solid #9e2f56 !important;
+}
+
+article > div:first-child > div {
+  background: rgba(255, 249, 251, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  border-radius: 1.25rem !important;
+}
+
+article > div:first-child h1,
+article > div:first-child p {
+  color: #ffffff !important;
+}
+
+article > div:first-child p.rounded-full,
+article > div:first-child .h-12.w-12 {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  color: #ffffff !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #ffffff !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: rgba(255, 255, 255, 0.85) !important;
+}
+
+article section,
+article blockquote {
+  background: #fff4f8 !important;
+  border: 1px solid rgba(158, 47, 86, 0.28) !important;
+  border-radius: 1.25rem !important;
+  color: #2b1420 !important;
+}
+
+article blockquote {
+  background: #ffeaf2 !important;
+  border-left: 5px solid #e75480 !important;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #d64572 !important;
+  color: #ffffff !important;
+  border: 2px solid #9e2f56 !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 10px 24px -8px rgba(196, 69, 105, 0.55) !important;
+}
+
+article a[target="_blank"].inline-flex:hover {
+  background: #c44569 !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex,
+article a[href="/ja/imprint"].inline-flex {
+  background: #ffffff !important;
+  color: #9e2f56 !important;
+  border: 2px solid #d64572 !important;
+  border-radius: 9999px !important;
+}
+
+article section span.rounded {
+  background: #ffe1ec !important;
+  border-color: #d64572 !important;
+}
+
+/* Dark Mode — Yozakura (Night Cherry Blossom) */
+html[data-color-mode="dark"] {
+  --flyer-bright: #1e1218;
+  --flyer-base: #e75480;
+  --flyer-rich: #180d13;
+  --flyer-deep: #12080d;
+  --flyer-dark: #f78fb3;
+  --flyer-ink: #fcebf1;
+  --flyer-header-bg: rgba(24, 12, 18, 0.94);
+  --flyer-border-soft: rgba(247, 143, 179, 0.3);
+}
+
+html[data-color-mode="dark"] body {
+  background:
+    radial-gradient(circle at 18% 15%, rgba(231, 84, 128, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 82% 85%, rgba(196, 69, 105, 0.2) 0%, transparent 48%),
+    #12090e !important;
+  color: #fcebf1 !important;
+}
+
+html[data-color-mode="dark"] header,
+html[data-color-mode="dark"] footer {
+  background: rgba(24, 12, 18, 0.94) !important;
+  border-color: rgba(247, 143, 179, 0.45) !important;
+}
+
+html[data-color-mode="dark"] header a,
+html[data-color-mode="dark"] footer p,
+html[data-color-mode="dark"] footer a {
+  color: #fcebf1 !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #2b1620 !important;
+  border-color: #f78fb3 !important;
+  color: #fcebf1 !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #1e1218;
+  color: #fcebf1;
+}
+
+html[data-color-mode="dark"] article {
+  background: #1e1117 !important;
+  border-color: rgba(247, 143, 179, 0.4) !important;
+  box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.72) !important;
+}
+
+html[data-color-mode="dark"] article > div:first-child {
+  background: linear-gradient(135deg, #4b1d30 0%, #7c2446 60%, #a3325b 100%) !important;
+  border-bottom-color: rgba(247, 143, 179, 0.4) !important;
+}
+
+html[data-color-mode="dark"] article section,
+html[data-color-mode="dark"] article blockquote {
+  background: #27151e !important;
+  border-color: rgba(247, 143, 179, 0.28) !important;
+  color: #fcebf1 !important;
+}
+
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p,
+html[data-color-mode="dark"] article blockquote p,
+html[data-color-mode="dark"] article blockquote footer {
+  color: #fcebf1 !important;
+}
+
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex,
+html[data-color-mode="dark"] article a[href="/ja/imprint"].inline-flex {
+  background: transparent !important;
+  color: #fbc2d6 !important;
+  border-color: #f78fb3 !important;
+}
+
+html[data-color-mode="dark"] article section span.rounded {
+  background: #3a1d2b !important;
+  border-color: #f78fb3 !important;
+  color: #ffd6e5 !important;
+}

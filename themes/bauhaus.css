@@ -1,0 +1,234 @@
+/* Geometric / Bauhaus — Structured primary geometry with #7cb200 green, cream, and black blocks */
+:root {
+  --flyer-bright: #f5f2e8;
+  --flyer-base: #7cb200;
+  --flyer-rich: #ebe6d7;
+  --flyer-deep: #141414;
+  --flyer-dark: #5a7d1f;
+  --flyer-ink: #141414;
+  --flyer-hero-inner: transparent;
+  --flyer-header-bg: #f5f2e8;
+  --flyer-border-soft: #141414;
+  --flyer-border-hero: #141414;
+}
+
+body {
+  background:
+    linear-gradient(90deg, #7cb200 0 18px, transparent 18px),
+    #f5f2e8 !important;
+  color: #141414 !important;
+  font-family: "Futura", "Century Gothic", "Avenir Next", "Helvetica Neue", sans-serif !important;
+}
+
+header,
+footer,
+article,
+section,
+blockquote,
+a,
+p,
+span,
+select,
+button,
+div {
+  border-radius: 0 !important;
+}
+
+header {
+  background: #f5f2e8 !important;
+  border-bottom: 4px solid #141414 !important;
+}
+
+footer {
+  background: #141414 !important;
+  border-top: 4px solid #7cb200 !important;
+}
+
+footer p,
+footer a {
+  color: #f5f2e8 !important;
+}
+
+header .rounded-sm {
+  background: #7cb200 !important;
+  border: 3px solid #141414 !important;
+  border-radius: 9999px !important;
+}
+
+header .rounded-sm svg {
+  stroke: #141414 !important;
+}
+
+header .rounded-full,
+header button.rounded-full {
+  background: #f5f2e8 !important;
+  border: 3px solid #141414 !important;
+  color: #141414 !important;
+}
+
+header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: #f5f2e8 !important;
+  border: 4px solid #141414 !important;
+  box-shadow: 12px 12px 0 0 #7cb200 !important;
+}
+
+article > div:first-child {
+  background: #7cb200 !important;
+  border-bottom: 4px solid #141414 !important;
+}
+
+article > div:first-child > div {
+  background: #f5f2e8 !important;
+  border: 4px solid #141414 !important;
+}
+
+article > div:first-child .h-12.w-12 {
+  background: #7cb200 !important;
+  border: 3px solid #141414 !important;
+  border-radius: 9999px !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #141414 !important;
+}
+
+article > div:first-child p.rounded-full {
+  background: #141414 !important;
+  color: #f5f2e8 !important;
+  border: none !important;
+}
+
+article > div:first-child h1 {
+  color: #141414 !important;
+  text-transform: uppercase !important;
+  letter-spacing: -0.02em !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: #7cb200 !important;
+  height: 6px !important;
+  width: 6rem !important;
+}
+
+article section,
+article blockquote {
+  background: #ffffff !important;
+  border: 3px solid #141414 !important;
+  color: #141414 !important;
+}
+
+article blockquote {
+  background: #7cb200 !important;
+  color: #141414 !important;
+}
+
+article blockquote p,
+article blockquote footer {
+  color: #141414 !important;
+}
+
+article blockquote footer {
+  border-top-color: rgba(20, 20, 20, 0.35) !important;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #141414 !important;
+  color: #f5f2e8 !important;
+  border: 3px solid #141414 !important;
+  box-shadow: 5px 5px 0 0 #7cb200 !important;
+  text-transform: uppercase !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: #f5f2e8 !important;
+  color: #141414 !important;
+  border: 3px solid #141414 !important;
+  text-transform: uppercase !important;
+}
+
+article section span.rounded {
+  background: #e2f0ca !important;
+  border: 2px solid #141414 !important;
+}
+
+@media (max-width: 640px) {
+  body {
+    background: #f5f2e8 !important;
+  }
+  article {
+    box-shadow: 5px 5px 0 0 #7cb200 !important;
+  }
+}
+
+/* Dark Mode — Geometric / Bauhaus */
+html[data-color-mode="dark"] {
+  --flyer-bright: #1a1a1a;
+  --flyer-ink: #f5f2e8;
+}
+
+html[data-color-mode="dark"] body {
+  background:
+    linear-gradient(90deg, #7cb200 0 18px, transparent 18px),
+    #121212 !important;
+  color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] header {
+  background: #1a1a1a !important;
+  border-color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] header a {
+  color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #1a1a1a !important;
+  border-color: #f5f2e8 !important;
+  color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #1a1a1a;
+  color: #f5f2e8;
+}
+
+html[data-color-mode="dark"] article {
+  background: #1a1a1a !important;
+  border-color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] article > div:first-child > div {
+  background: #1a1a1a !important;
+  border-color: #141414 !important;
+}
+
+html[data-color-mode="dark"] article > div:first-child h1,
+html[data-color-mode="dark"] article > div:first-child p {
+  color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] article section {
+  background: #222222 !important;
+  border-color: #f5f2e8 !important;
+  color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p {
+  color: #f5f2e8 !important;
+}
+
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex {
+  background: #1a1a1a !important;
+  color: #f5f2e8 !important;
+  border-color: #f5f2e8 !important;
+}

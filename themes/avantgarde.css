@@ -1,0 +1,183 @@
+/* Avant-Garde — Expressive asymmetric energy with #7cb200 lime-green flashes and stark ink */
+:root {
+  --flyer-bright: #fffdf7;
+  --flyer-base: #7cb200;
+  --flyer-rich: #14190c;
+  --flyer-deep: #000000;
+  --flyer-dark: #7cb200;
+  --flyer-ink: #0a0d08;
+  --flyer-hero-inner: rgba(255, 253, 247, 0.94);
+  --flyer-header-bg: rgba(10, 13, 8, 0.98);
+  --flyer-border-soft: rgba(10, 13, 8, 0.75);
+  --flyer-border-hero: #0a0d08;
+}
+
+body {
+  background: repeating-linear-gradient(
+    -45deg,
+    #0a0d08,
+    #0a0d08 24px,
+    #14190c 24px,
+    #14190c 48px
+  ) !important;
+  color: #0a0d08;
+  font-family: "Arial Black", Impact, "Helvetica Neue", sans-serif !important;
+}
+
+header,
+footer {
+  background: #0a0d08 !important;
+  border-color: #7cb200 !important;
+  border-width: 3px !important;
+}
+
+header a,
+footer p,
+footer a {
+  color: #fffdf7 !important;
+}
+
+header .rounded-sm {
+  background: #7cb200 !important;
+  border: 2px solid #fffdf7 !important;
+  transform: rotate(-8deg);
+}
+
+header .rounded-full {
+  background: #1c2411 !important;
+  border-color: #7cb200 !important;
+  color: #fffdf7 !important;
+}
+
+header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: #fffdf7 !important;
+  border: 4px solid #7cb200 !important;
+  border-radius: 0 !important;
+  box-shadow: -14px 14px 0 0 #7cb200 !important;
+}
+
+article > div:first-child {
+  background: #0a0d08 !important;
+  border-bottom: 4px solid #7cb200 !important;
+  color: #fffdf7 !important;
+}
+
+article > div:first-child > div {
+  background: transparent !important;
+  border: 2px dashed #7cb200 !important;
+  border-radius: 0 !important;
+  transform: rotate(-0.6deg);
+}
+
+article > div:first-child h1 {
+  color: #7cb200 !important;
+  font-style: italic !important;
+  letter-spacing: -0.05em !important;
+  text-transform: uppercase !important;
+}
+
+article > div:first-child p {
+  color: #fffdf7 !important;
+}
+
+article > div:first-child p.rounded-full {
+  background: #7cb200 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  color: #0a0d08 !important;
+  transform: rotate(1.5deg);
+}
+
+article > div:first-child .h-12.w-12 {
+  background: #7cb200 !important;
+  border: 2px solid #fffdf7 !important;
+  border-radius: 0 !important;
+  transform: rotate(45deg);
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #0a0d08 !important;
+  transform: rotate(-45deg);
+}
+
+article > div:first-child .h-0\.5 {
+  background: #7cb200 !important;
+  height: 4px !important;
+  transform: rotate(-3deg);
+}
+
+article section,
+article blockquote {
+  background: #f5f7f0 !important;
+  border: 3px solid #0a0d08 !important;
+  border-radius: 0 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+article blockquote {
+  background: #7cb200 !important;
+  color: #0a0d08 !important;
+  box-shadow: 6px 6px 0 0 #0a0d08;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #0a0d08 !important;
+  color: #7cb200 !important;
+  border: 3px solid #0a0d08 !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 0 #7cb200 !important;
+  text-transform: uppercase !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: #fffdf7 !important;
+  color: #0a0d08 !important;
+  border: 3px solid #0a0d08 !important;
+  border-radius: 0 !important;
+  text-transform: uppercase !important;
+}
+
+article section span.rounded {
+  background: #e2f0ca !important;
+  border-color: #0a0d08 !important;
+  border-radius: 0 !important;
+}
+
+@media (max-width: 640px) {
+  article {
+    box-shadow: -6px 6px 0 0 #7cb200 !important;
+  }
+  article > div:first-child > div {
+    transform: none !important;
+  }
+}
+
+/* Dark Mode — Avant-Garde */
+html[data-color-mode="dark"] {
+  --flyer-bright: #0c100a;
+  --flyer-ink: #f3f7f0;
+}
+html[data-color-mode="dark"] article {
+  background: #0e130c !important;
+}
+html[data-color-mode="dark"] article section {
+  background: #171e11 !important;
+  border-color: #7cb200 !important;
+  color: #f3f7f0 !important;
+}
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p {
+  color: #f3f7f0 !important;
+}
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex {
+  background: #0e130c !important;
+  color: #7cb200 !important;
+  border-color: #7cb200 !important;
+}

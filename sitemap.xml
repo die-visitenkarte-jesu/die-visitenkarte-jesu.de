@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa" />
+  </url>
+  <url>
+    <loc>/en</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa" />
+  </url>
+  <url>
+    <loc>/ja</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa" />
+  </url>
+  <url>
+    <loc>/fa</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa" />
+  </url>
+  <url>
+    <loc>/impressum</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/impressum" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/imprint" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/imprint" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/imprint" />
+  </url>
+  <url>
+    <loc>/en/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/impressum" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/imprint" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/imprint" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/imprint" />
+  </url>
+  <url>
+    <loc>/ja/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/impressum" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/imprint" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/imprint" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/imprint" />
+  </url>
+  <url>
+    <loc>/fa/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/impressum" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/imprint" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/imprint" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/imprint" />
+  </url>
+  <url>
+    <loc>/datenschutz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/privacy" />
+  </url>
+  <url>
+    <loc>/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/privacy" />
+  </url>
+  <url>
+    <loc>/ja/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/privacy" />
+  </url>
+  <url>
+    <loc>/fa/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="fa" href="/fa/privacy" />
+  </url>
+</urlset>

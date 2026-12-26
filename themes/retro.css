@@ -1,0 +1,178 @@
+/* Retro Print — Warm newsprint paper, #7cb200 olive-lime ink, and dashed flyer rules */
+:root {
+  --flyer-bright: #f5eedb;
+  --flyer-base: #779949;
+  --flyer-rich: #e8dec5;
+  --flyer-deep: #546c33;
+  --flyer-dark: #3b4d23;
+  --flyer-ink: #1e2418;
+  --flyer-hero-inner: rgba(245, 238, 219, 0.35);
+  --flyer-header-bg: rgba(245, 238, 219, 0.96);
+  --flyer-border-soft: rgba(84, 108, 51, 0.45);
+  --flyer-border-hero: rgba(84, 108, 51, 0.7);
+}
+
+body {
+  background: radial-gradient(rgba(84, 108, 51, 0.16) 1px, transparent 1px), #e8dec5 !important;
+  background-size: 16px 16px !important;
+  color: #1e2418;
+  font-family: "Trebuchet MS", "Gill Sans", Verdana, sans-serif !important;
+}
+
+header {
+  background: #f5eedb !important;
+  border-bottom: 3px dashed #546c33 !important;
+}
+
+footer {
+  background: #f5eedb !important;
+  border-top: 3px dashed #546c33 !important;
+}
+
+header .rounded-sm {
+  background: #546c33 !important;
+  border: 2px solid #1e2418 !important;
+  border-radius: 0.4rem !important;
+}
+
+header .rounded-sm svg {
+  stroke: #f5eedb !important;
+}
+
+header .rounded-full {
+  background: #efe5cc !important;
+  border: 2px solid #546c33 !important;
+}
+
+header a[aria-current="true"] {
+  background: #546c33 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: #f5eedb !important;
+  border: 3px solid #546c33 !important;
+  border-radius: 1rem !important;
+  box-shadow: 10px 10px 0 0 #7cb200 !important;
+}
+
+article > div:first-child {
+  background: #546c33 !important;
+  border-bottom: 3px dashed #f5eedb !important;
+}
+
+article > div:first-child > div {
+  background: rgba(245, 238, 219, 0.1) !important;
+  border: 2px dashed #f5eedb !important;
+}
+
+article > div:first-child h1,
+article > div:first-child p {
+  color: #f5eedb !important;
+}
+
+article > div:first-child p.rounded-full {
+  background: #f5eedb !important;
+  color: #3b4d23 !important;
+  border: 2px solid #1e2418 !important;
+}
+
+article > div:first-child .h-12.w-12 {
+  background: #f5eedb !important;
+  border: 2px solid #1e2418 !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #3b4d23 !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: #f5eedb !important;
+}
+
+article section,
+article blockquote {
+  background: #efe5cc !important;
+  border: 2px solid #546c33 !important;
+}
+
+article blockquote {
+  background: #e5ecd6 !important;
+  border-style: dashed !important;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #546c33 !important;
+  color: #f5eedb !important;
+  border: 2px solid #1e2418 !important;
+  box-shadow: 4px 4px 0 0 #1e2418 !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: #f5eedb !important;
+  color: #1e2418 !important;
+  border: 2px solid #546c33 !important;
+}
+
+article section span.rounded {
+  background: #e2ebd0 !important;
+  border-color: #546c33 !important;
+}
+
+/* Dark Mode — Retro Print */
+html[data-color-mode="dark"] {
+  --flyer-bright: #202519;
+  --flyer-base: #7cb200;
+  --flyer-rich: #171b12;
+  --flyer-ink: #efe7d2;
+  --flyer-border-soft: rgba(152, 193, 96, 0.4);
+}
+html[data-color-mode="dark"] body {
+  background: radial-gradient(rgba(152, 193, 96, 0.14) 1px, transparent 1px), #171b12 !important;
+  background-size: 16px 16px !important;
+  color: #efe7d2 !important;
+}
+html[data-color-mode="dark"] header,
+html[data-color-mode="dark"] footer {
+  background: #202519 !important;
+  border-color: #98c160 !important;
+}
+html[data-color-mode="dark"] header a,
+html[data-color-mode="dark"] footer p,
+html[data-color-mode="dark"] footer a {
+  color: #efe7d2 !important;
+}
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #282f20 !important;
+  border-color: #98c160 !important;
+  color: #efe7d2 !important;
+}
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #202519;
+  color: #efe7d2;
+}
+html[data-color-mode="dark"] article {
+  background: #202519 !important;
+  border-color: #98c160 !important;
+  box-shadow: 10px 10px 0 0 #3b4d23 !important;
+}
+html[data-color-mode="dark"] article section,
+html[data-color-mode="dark"] article blockquote {
+  background: #282f20 !important;
+  border-color: #98c160 !important;
+  color: #efe7d2 !important;
+}
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p,
+html[data-color-mode="dark"] article blockquote p,
+html[data-color-mode="dark"] article blockquote footer {
+  color: #efe7d2 !important;
+}
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex {
+  background: #202519 !important;
+  color: #efe7d2 !important;
+  border-color: #98c160 !important;
+}

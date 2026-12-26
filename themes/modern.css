@@ -1,0 +1,271 @@
+/* Modern — Sleek contemporary design with flat crisp surfaces and okhsl(128, 100%, 65%) (#7cb200) accents */
+:root {
+  --flyer-bright: #ffffff;
+  --flyer-base: #7cb200;
+  --flyer-rich: #679500;
+  --flyer-deep: #50720d;
+  --flyer-dark: #39510f;
+  --flyer-ink: #0f172a;
+  --flyer-hero-inner: rgba(255, 255, 255, 0.14);
+  --flyer-header-bg: rgba(255, 255, 255, 0.92);
+  --flyer-border-soft: rgba(15, 23, 42, 0.1);
+  --flyer-border-hero: rgba(10, 18, 12, 0.22);
+}
+
+body {
+  background: #f5f7f3 !important;
+  color: #0f172a;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+}
+
+footer {
+  background: #ffffff !important;
+  border-top: 1px solid rgba(15, 23, 42, 0.08) !important;
+}
+
+header .rounded-sm {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  border-radius: 0.5rem !important;
+}
+
+header .rounded-full {
+  background: #f2f5ee !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+}
+
+/* Active language switcher pill: green background with pure white text */
+html body header a[aria-current="true"],
+html[data-color-mode="dark"] body header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 1.5rem !important;
+  box-shadow: 0 20px 50px -20px rgba(80, 114, 13, 0.16), 0 4px 12px rgba(15, 23, 42, 0.04) !important;
+}
+
+/* Flat solid #7cb200 hero banner with crisp black text */
+article > div:first-child {
+  background: #7cb200 !important;
+  border-bottom: none !important;
+}
+
+article > div:first-child > div {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(10, 18, 12, 0.22) !important;
+  border-radius: 1rem !important;
+}
+
+article > div:first-child h1,
+article > div:first-child p,
+article > div:first-child strong {
+  color: #0a120c !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: rgba(10, 18, 12, 0.55) !important;
+}
+
+article > div:first-child p.rounded-full {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid rgba(10, 18, 12, 0.25) !important;
+}
+
+article > div:first-child .h-12.w-12 {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid rgba(10, 18, 12, 0.25) !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #0a120c !important;
+}
+
+/* Default plain neutral gray boxes */
+article section {
+  background: #f5f6f4 !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+/* Green-accented boxes: ONLY the Invitation quote box and the 4 Gospel of John boxes */
+article blockquote,
+article [data-accent-grid] > section {
+  background: #f1f7e5 !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-left: 4px solid #7cb200 !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+html[dir="rtl"] article blockquote,
+html[dir="rtl"] article [data-accent-grid] > section {
+  border-left: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-right: 4px solid #7cb200 !important;
+}
+
+/* Primary green buttons (Bible App CTA, form submit, Back-to-Home on imprint/privacy) — ALWAYS white text */
+html body article a[target="_blank"].inline-flex:not([href*="apps.apple.com"]):not([href*="play.google.com"]),
+html body article button[type="submit"].inline-flex,
+html body article a[href="/"].inline-flex,
+html body article a[href="/en"].inline-flex,
+html body article a[href="/ja"].inline-flex,
+html body article a[href="/fa"].inline-flex,
+html[data-color-mode="dark"] body article a[target="_blank"].inline-flex:not([href*="apps.apple.com"]):not([href*="play.google.com"]),
+html[data-color-mode="dark"] body article button[type="submit"].inline-flex,
+html[data-color-mode="dark"] body article a[href="/"].inline-flex,
+html[data-color-mode="dark"] body article a[href="/en"].inline-flex,
+html[data-color-mode="dark"] body article a[href="/ja"].inline-flex,
+html[data-color-mode="dark"] body article a[href="/fa"].inline-flex {
+  background: #7cb200 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 8px 20px -6px rgba(124, 178, 0, 0.5) !important;
+}
+
+html body article a[target="_blank"].inline-flex:not([href*="apps.apple.com"]):not([href*="play.google.com"]):hover,
+html body article button[type="submit"].inline-flex:hover,
+html body article a[href="/"].inline-flex:hover,
+html body article a[href="/en"].inline-flex:hover,
+html body article a[href="/ja"].inline-flex:hover,
+html body article a[href="/fa"].inline-flex:hover,
+html[data-color-mode="dark"] body article a[target="_blank"].inline-flex:not([href*="apps.apple.com"]):not([href*="play.google.com"]):hover,
+html[data-color-mode="dark"] body article button[type="submit"].inline-flex:hover,
+html[data-color-mode="dark"] body article a[href="/"].inline-flex:hover,
+html[data-color-mode="dark"] body article a[href="/en"].inline-flex:hover,
+html[data-color-mode="dark"] body article a[href="/ja"].inline-flex:hover,
+html[data-color-mode="dark"] body article a[href="/fa"].inline-flex:hover {
+  background: #679500 !important;
+  color: #ffffff !important;
+}
+
+/* App Store & Google Play badges: pure black background with white text and icons */
+html body article a[href*="apps.apple.com"],
+html body article a[href*="play.google.com"],
+html[data-color-mode="dark"] body article a[href*="apps.apple.com"],
+html[data-color-mode="dark"] body article a[href*="play.google.com"] {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #000000 !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18) !important;
+}
+html[data-color-mode="dark"] body article a[href*="apps.apple.com"],
+html[data-color-mode="dark"] body article a[href*="play.google.com"] {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+html body article a[href*="apps.apple.com"] span,
+html body article a[href*="apps.apple.com"] svg,
+html body article a[href*="play.google.com"] span,
+html body article a[href*="play.google.com"] svg,
+html[data-color-mode="dark"] body article a[href*="apps.apple.com"] span,
+html[data-color-mode="dark"] body article a[href*="apps.apple.com"] svg,
+html[data-color-mode="dark"] body article a[href*="play.google.com"] span,
+html[data-color-mode="dark"] body article a[href*="play.google.com"] svg {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex,
+article a[href="/ja/imprint"].inline-flex {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(15, 23, 42, 0.2) !important;
+  border-radius: 9999px !important;
+}
+
+article section span.rounded {
+  background: #e2f0ca !important;
+  border-color: #679500 !important;
+}
+
+/* Dark Mode — Modern */
+html[data-color-mode="dark"] {
+  --flyer-bright: #141a10;
+  --flyer-base: #7cb200;
+  --flyer-rich: #0d120a;
+  --flyer-deep: #070a06;
+  --flyer-dark: #92d000;
+  --flyer-ink: #eef2ea;
+  --flyer-header-bg: rgba(14, 19, 11, 0.92);
+  --flyer-border-soft: rgba(255, 255, 255, 0.12);
+}
+html[data-color-mode="dark"] body {
+  background: #0e140a !important;
+  color: #eef2ea !important;
+}
+html[data-color-mode="dark"] header,
+html[data-color-mode="dark"] footer {
+  background: rgba(14, 19, 11, 0.92) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+html[data-color-mode="dark"] header a:not([aria-current="true"]),
+html[data-color-mode="dark"] footer p,
+html[data-color-mode="dark"] footer a {
+  color: #eef2ea !important;
+}
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #1a2315 !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: #eef2ea !important;
+}
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #141a10;
+  color: #eef2ea;
+}
+html[data-color-mode="dark"] article {
+  background: #141a10 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.75) !important;
+}
+html[data-color-mode="dark"] article section {
+  background: #1b1f1a !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #eef2ea !important;
+}
+html[data-color-mode="dark"] article blockquote,
+html[data-color-mode="dark"] article [data-accent-grid] > section {
+  background: #1a2215 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  border-left: 4px solid #7cb200 !important;
+  color: #eef2ea !important;
+}
+html[data-color-mode="dark"][dir="rtl"] article blockquote,
+html[data-color-mode="dark"][dir="rtl"] article [data-accent-grid] > section {
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 4px solid #7cb200 !important;
+}
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p,
+html[data-color-mode="dark"] article section li,
+html[data-color-mode="dark"] article section label,
+html[data-color-mode="dark"] article section a:not(.inline-flex):not([href*="apps.apple.com"]):not([href*="play.google.com"]),
+html[data-color-mode="dark"] article blockquote p,
+html[data-color-mode="dark"] article blockquote footer {
+  color: #eef2ea !important;
+}
+html[data-color-mode="dark"] article section input,
+html[data-color-mode="dark"] article section textarea {
+  background: #10160c !important;
+  color: #eef2ea !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex,
+html[data-color-mode="dark"] article a[href="/ja/imprint"].inline-flex {
+  background: #1a2215 !important;
+  color: #eef2ea !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}

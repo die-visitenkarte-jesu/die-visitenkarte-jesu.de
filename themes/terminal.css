@@ -1,0 +1,172 @@
+/* Terminal — Crisp #7cb200 phosphor-lime monospace console aesthetic */
+:root {
+  --flyer-bright: #10140a;
+  --flyer-base: #7cb200;
+  --flyer-rich: #0b1006;
+  --flyer-deep: #060904;
+  --flyer-dark: #425b19;
+  --flyer-ink: #e2f3be;
+  --flyer-hero-inner: rgba(124, 178, 0, 0.05);
+  --flyer-header-bg: rgba(9, 13, 6, 0.96);
+  --flyer-border-soft: rgba(124, 178, 0, 0.45);
+  --flyer-border-hero: rgba(124, 178, 0, 0.65);
+}
+
+body {
+  background: repeating-linear-gradient(
+    0deg,
+    #0a0f05,
+    #0a0f05 2px,
+    #0d1407 2px,
+    #0d1407 4px
+  ) !important;
+  color: #e2f3be !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
+}
+
+header,
+footer,
+article,
+section,
+blockquote,
+a,
+p,
+span,
+select,
+button,
+div {
+  border-radius: 0 !important;
+}
+
+header,
+footer {
+  background: #090d05 !important;
+  border-color: #7cb200 !important;
+  border-width: 1px !important;
+}
+
+header a,
+footer p,
+footer a {
+  color: #7cb200 !important;
+}
+
+header .rounded-sm {
+  background: transparent !important;
+  border: 1px solid #7cb200 !important;
+}
+
+header .rounded-sm svg {
+  stroke: #7cb200 !important;
+}
+
+header .rounded-full,
+header button.rounded-full {
+  background: #101609 !important;
+  border: 1px solid #7cb200 !important;
+  color: #7cb200 !important;
+}
+
+header .rounded-full option {
+  background: #0a0f05;
+  color: #7cb200;
+}
+
+header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+article {
+  background: #0d1207 !important;
+  border: 1px solid #7cb200 !important;
+  box-shadow: 0 0 28px -8px rgba(124, 178, 0, 0.35) !important;
+}
+
+article > div:first-child {
+  background: #111809 !important;
+  border-bottom: 1px dashed #7cb200 !important;
+}
+
+article > div:first-child > div {
+  background: rgba(124, 178, 0, 0.04) !important;
+  border: 1px dashed rgba(124, 178, 0, 0.6) !important;
+}
+
+article > div:first-child h1 {
+  color: #7cb200 !important;
+}
+
+article > div:first-child h1::before {
+  content: "> ";
+  opacity: 0.75;
+}
+
+article > div:first-child p {
+  color: #e2f3be !important;
+}
+
+article > div:first-child p.rounded-full,
+article > div:first-child .h-12.w-12 {
+  background: #090d05 !important;
+  border: 1px solid #7cb200 !important;
+  color: #7cb200 !important;
+}
+
+article > div:first-child .h-12.w-12 svg {
+  stroke: #7cb200 !important;
+}
+
+article > div:first-child .h-0\.5 {
+  background: #7cb200 !important;
+  height: 1px !important;
+}
+
+article section,
+article blockquote {
+  background: #101609 !important;
+  border: 1px solid rgba(124, 178, 0, 0.45) !important;
+  color: #e2f3be !important;
+}
+
+article section h2,
+article section p,
+article blockquote p,
+article blockquote footer {
+  color: #e2f3be !important;
+}
+
+article section h2::before {
+  content: "// ";
+  color: #7cb200;
+}
+
+article a[target="_blank"].inline-flex {
+  background: #7cb200 !important;
+  color: #090d05 !important;
+  border: 1px solid #7cb200 !important;
+  box-shadow: none !important;
+}
+
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: transparent !important;
+  color: #7cb200 !important;
+  border: 1px solid #7cb200 !important;
+}
+
+article section span.rounded {
+  background: #1a240e !important;
+  border: 1px dashed #7cb200 !important;
+  color: #a9ea32 !important;
+}
+
+/* Dark Mode — Terminal (deeper phosphor CRT) */
+html[data-color-mode="dark"] body {
+  background: #040602 !important;
+}
+
+html[data-color-mode="dark"] article {
+  background: #070a04 !important;
+  box-shadow: 0 0 36px -6px rgba(124, 178, 0, 0.45) !important;
+}

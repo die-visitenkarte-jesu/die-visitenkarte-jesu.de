@@ -1,0 +1,215 @@
+/* Flyer Green — Vibrant green flyer frame with crisp white reading surfaces and black sans-serif ink */
+:root {
+  --flyer-bright: #ffffff;
+  --flyer-base: #7cb200;
+  --flyer-rich: #679500;
+  --flyer-deep: #5a7d1f;
+  --flyer-dark: #304413;
+  --flyer-ink: #0a120c;
+  --flyer-hero-inner: rgba(255, 255, 255, 0.22);
+  --flyer-header-bg: rgba(255, 255, 255, 0.96);
+  --flyer-border-soft: rgba(10, 18, 12, 0.2);
+  --flyer-border-hero: rgba(10, 18, 12, 0.35);
+}
+
+/* Vibrant saturated green canvas framing a crisp, readable card */
+body {
+  background: linear-gradient(160deg, #92d000 0%, #7cb200 52%, #5a7d1f 100%);
+  color: #0a120c;
+}
+
+/* Clean white header & footer for effortless navigation legibility */
+header {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border-bottom: 3px solid #679500 !important;
+}
+
+footer {
+  background: #ffffff !important;
+  border-top: 3px solid #679500 !important;
+}
+
+/* Header logo cross badge & active DE/EN switcher stay vibrant green */
+header .rounded-sm {
+  background: #7cb200 !important;
+}
+
+header .rounded-full {
+  background: #f7fbf0 !important;
+  border-color: #0a120c !important;
+}
+
+header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+
+/* Main flyer card: crisp pure white with clean depth */
+article {
+  background: #ffffff !important;
+  border-color: #0a120c !important;
+  box-shadow: 0 24px 60px -16px rgba(33, 47, 12, 0.42), 0 0 0 1px rgba(33, 47, 12, 0.12) !important;
+}
+
+/* Hero banner: vibrant #7cb200 green with bold black ink (~8.4:1 contrast) */
+article > div:first-child {
+  background: linear-gradient(135deg, #92d000 0%, #7cb200 55%, #679500 100%) !important;
+  border-bottom: 2px solid #0a120c !important;
+}
+
+article > div:first-child > div {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border-color: rgba(10, 18, 12, 0.28) !important;
+}
+
+/* White kicker pill & emblem inside vibrant green hero */
+article > div:first-child p.rounded-full,
+article > div:first-child .rounded-full {
+  background: #ffffff !important;
+  border-color: #0a120c !important;
+}
+
+/* Reading cards on pure white / ultra-light tint for crystal-clear black text */
+article section,
+article blockquote {
+  background: #f7fbf0 !important;
+  border: 2px solid #304413 !important;
+  color: #0a120c !important;
+}
+
+article blockquote {
+  background: #eef6e0 !important;
+  border-left: 6px solid #679500 !important;
+}
+
+/* Bold, vibrant green primary CTA button with sharp black border & ink */
+article a[target="_blank"].inline-flex {
+  background: #7cb200 !important;
+  color: #0a120c !important;
+  border-color: #0a120c !important;
+  box-shadow: 4px 4px 0 0 #0a120c !important;
+}
+
+article a[target="_blank"].inline-flex:hover {
+  background: #92d000 !important;
+}
+
+/* Secondary button stays crisp white */
+article a[href="/impressum"].inline-flex,
+article a[href="/en/imprint"].inline-flex {
+  background: #ffffff !important;
+  color: #0a120c !important;
+  border-color: #0a120c !important;
+}
+
+article a[href="/impressum"].inline-flex:hover,
+article a[href="/en/imprint"].inline-flex:hover {
+  background: #eef6e0 !important;
+}
+
+/* Imprint header band */
+article > div:first-child p.uppercase {
+  color: #0a120c;
+}
+
+/* Placeholder highlights on imprint pages */
+article section span.rounded {
+  background: #e2f0ca !important;
+  border-color: #679500 !important;
+}
+
+/* Dark Mode — Flyer Green */
+html[data-color-mode="dark"] {
+  --flyer-bright: #141c0b;
+  --flyer-base: #7cb200;
+  --flyer-rich: #0d1307;
+  --flyer-deep: #070b04;
+  --flyer-dark: #92d000;
+  --flyer-ink: #f2f8e8;
+  --flyer-hero-inner: rgba(0, 0, 0, 0.16);
+  --flyer-header-bg: rgba(16, 22, 9, 0.96);
+  --flyer-border-soft: rgba(124, 178, 0, 0.35);
+  --flyer-border-hero: rgba(0, 0, 0, 0.3);
+}
+html[data-color-mode="dark"] body {
+  background: linear-gradient(160deg, #1b270d 0%, #111808 55%, #090d04 100%) !important;
+  color: #f2f8e8 !important;
+}
+html[data-color-mode="dark"] header,
+html[data-color-mode="dark"] footer {
+  background: rgba(16, 22, 9, 0.96) !important;
+  border-color: #7cb200 !important;
+}
+html[data-color-mode="dark"] header a,
+html[data-color-mode="dark"] footer p,
+html[data-color-mode="dark"] footer a {
+  color: #f2f8e8 !important;
+}
+html[data-color-mode="dark"] header .rounded-full,
+html[data-color-mode="dark"] header button.rounded-full {
+  background: #1d2810 !important;
+  border-color: #7cb200 !important;
+  color: #f2f8e8 !important;
+}
+html[data-color-mode="dark"] header .rounded-full option {
+  background: #141c0b;
+  color: #f2f8e8;
+}
+html[data-color-mode="dark"] header a[aria-current="true"] {
+  background: #7cb200 !important;
+  color: #ffffff!important;
+}
+html[data-color-mode="dark"] article {
+  background: #141c0b !important;
+  border-color: #7cb200 !important;
+  box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.7) !important;
+}
+html[data-color-mode="dark"] article > div:first-child {
+  background: linear-gradient(135deg, #7cb200 0%, #679500 60%, #5a7d1f 100%) !important;
+  border-bottom-color: #7cb200 !important;
+}
+html[data-color-mode="dark"] article > div:first-child h1,
+html[data-color-mode="dark"] article > div:first-child p {
+  color: #0a120c !important;
+}
+html[data-color-mode="dark"] article > div:first-child p.rounded-full,
+html[data-color-mode="dark"] article > div:first-child .h-12.w-12 {
+  background: #141c0b !important;
+  border-color: #0a120c !important;
+  color: #92d000 !important;
+}
+html[data-color-mode="dark"] article > div:first-child .h-12.w-12 svg {
+  stroke: #92d000 !important;
+}
+html[data-color-mode="dark"] article section,
+html[data-color-mode="dark"] article blockquote {
+  background: #1a240e !important;
+  border-color: rgba(124, 178, 0, 0.35) !important;
+  color: #f2f8e8 !important;
+}
+html[data-color-mode="dark"] article section h2,
+html[data-color-mode="dark"] article section p,
+html[data-color-mode="dark"] article blockquote p,
+html[data-color-mode="dark"] article blockquote footer {
+  color: #f2f8e8 !important;
+}
+html[data-color-mode="dark"] article blockquote {
+  border-left-color: #7cb200 !important;
+}
+html[data-color-mode="dark"] article a[target="_blank"].inline-flex {
+  background: #7cb200 !important;
+  color: #0a120c !important;
+  border-color: #92d000 !important;
+  box-shadow: 4px 4px 0 0 #425b19 !important;
+}
+html[data-color-mode="dark"] article a[href="/impressum"].inline-flex,
+html[data-color-mode="dark"] article a[href="/en/imprint"].inline-flex {
+  background: transparent !important;
+  color: #f2f8e8 !important;
+  border-color: #7cb200 !important;
+}
+html[data-color-mode="dark"] article section span.rounded {
+  background: #233014 !important;
+  border-color: #7cb200 !important;
+  color: #d6efb0 !important;
+}
